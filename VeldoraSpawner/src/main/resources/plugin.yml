@@ -1,0 +1,8 @@
+name: VeldoraNW-Spawner
+version: 1.0
+main: com.veldora.spawner.Main
+api-version: 1.21
+commands:
+  velsp:
+    description: VeldoraNW spawner komutu
+    usage: /velsp give <mob>

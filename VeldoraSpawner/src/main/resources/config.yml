@@ -1,0 +1,14 @@
+spawner-types:
+  - iron_golem
+  - blaze
+  - creeper
+  - zombie
+  - skeleton
+  - cave_spider
+  - zombified_piglin
+  - cow
+  - pig
+
+settings:
+  xp-gain-interval: 300
+  xp-amount: 5
